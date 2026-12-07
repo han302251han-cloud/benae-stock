@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 19:39",
+  "updated": "2026-12-07 21:13",
   "stocks": {
     "005010": {
       "integ": {
@@ -46,17 +46,17 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "184,238"
+            "value": "186,271"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "5.08억"
+            "value": "5.13억"
           },
           {
             "code": "marketValue",
             "key": "시총",
-            "value": "1,568억"
+            "value": "1,579억"
           },
           {
             "code": "foreignRate",
@@ -124,6 +124,22 @@
         "dealTrendInfos": [
           {
             "itemCode": "005010",
+            "bizdate": "20261207",
+            "foreignerPureBuyQuant": "+35,156",
+            "foreignerHoldRatio": "2.87%",
+            "organPureBuyQuant": "-5,745",
+            "individualPureBuyQuant": "-30,259",
+            "closePrice": "2,810",
+            "compareToPreviousClosePrice": "85",
+            "compareToPreviousPrice": {
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
+            },
+            "accumulatedTradingVolume": "186,271"
+          },
+          {
+            "itemCode": "005010",
             "bizdate": "20261204",
             "foreignerPureBuyQuant": "+16,307",
             "foreignerHoldRatio": "2.80%",
@@ -185,22 +201,6 @@
               "name": "RISING"
             },
             "accumulatedTradingVolume": "339,176"
-          },
-          {
-            "itemCode": "005010",
-            "bizdate": "20261130",
-            "foreignerPureBuyQuant": "+6,292",
-            "foreignerHoldRatio": "2.50%",
-            "organPureBuyQuant": "+29",
-            "individualPureBuyQuant": "-6,321",
-            "closePrice": "2,565",
-            "compareToPreviousClosePrice": "65",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            },
-            "accumulatedTradingVolume": "288,618"
           }
         ],
         "researches": [],
@@ -365,17 +365,17 @@
             "reutersCode": "003030",
             "stockName": "세아제강지주",
             "sosok": "0",
-            "closePrice": "117,900",
-            "compareToPreviousClosePrice": "10,100",
+            "closePrice": "118,700",
+            "compareToPreviousClosePrice": "10,900",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "9.37",
+            "fluctuationsRatio": "10.11",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "488,301",
+            "marketValue": "491,614",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -403,17 +403,17 @@
             "reutersCode": "009520",
             "stockName": "포스코엠텍",
             "sosok": "1",
-            "closePrice": "11,360",
-            "compareToPreviousClosePrice": "110",
+            "closePrice": "11,400",
+            "compareToPreviousClosePrice": "150",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "0.98",
+            "fluctuationsRatio": "1.33",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "473,061",
+            "marketValue": "474,726",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -440,6 +440,22 @@
         "irScheduleInfo": null
       },
       "trend": [
+        {
+          "itemCode": "005010",
+          "bizdate": "20261207",
+          "foreignerPureBuyQuant": "+35,156",
+          "foreignerHoldRatio": "2.87%",
+          "organPureBuyQuant": "-5,745",
+          "individualPureBuyQuant": "-30,259",
+          "closePrice": "2,810",
+          "compareToPreviousClosePrice": "85",
+          "compareToPreviousPrice": {
+            "code": "2",
+            "text": "상승",
+            "name": "RISING"
+          },
+          "accumulatedTradingVolume": "186,271"
+        },
         {
           "itemCode": "005010",
           "bizdate": "20261204",
@@ -583,22 +599,6 @@
             "name": "FALLING"
           },
           "accumulatedTradingVolume": "479,545"
-        },
-        {
-          "itemCode": "005010",
-          "bizdate": "20261123",
-          "foreignerPureBuyQuant": "+22,590",
-          "foreignerHoldRatio": "2.36%",
-          "organPureBuyQuant": "+432",
-          "individualPureBuyQuant": "-21,175",
-          "closePrice": "2,400",
-          "compareToPreviousClosePrice": "-150",
-          "compareToPreviousPrice": {
-            "code": "5",
-            "text": "하락",
-            "name": "FALLING"
-          },
-          "accumulatedTradingVolume": "496,820"
         }
       ],
       "annual": {
@@ -1019,17 +1019,17 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "3,326,637"
+            "value": "3,384,660"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "118억"
+            "value": "120억"
           },
           {
             "code": "marketValue",
             "key": "시총",
-            "value": "3조 6,483억"
+            "value": "3조 6,432억"
           },
           {
             "code": "foreignRate",
@@ -1061,7 +1061,7 @@
           {
             "code": "cnsPer",
             "key": "추정PER",
-            "value": "26.73배"
+            "value": "26.69배"
           },
           {
             "code": "cnsEps",
@@ -1095,6 +1095,22 @@
         "description": null,
         "etfKeyIndicator": null,
         "dealTrendInfos": [
+          {
+            "itemCode": "018880",
+            "bizdate": "20261207",
+            "foreignerPureBuyQuant": "+290,104",
+            "foreignerHoldRatio": "5.13%",
+            "organPureBuyQuant": "+11,902",
+            "individualPureBuyQuant": "-115,885",
+            "closePrice": "3,550",
+            "compareToPreviousClosePrice": "70",
+            "compareToPreviousPrice": {
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
+            },
+            "accumulatedTradingVolume": "3,384,660"
+          },
           {
             "itemCode": "018880",
             "bizdate": "20261204",
@@ -1158,22 +1174,6 @@
               "name": "RISING"
             },
             "accumulatedTradingVolume": "14,417,010"
-          },
-          {
-            "itemCode": "018880",
-            "bizdate": "20261130",
-            "foreignerPureBuyQuant": "+72,677",
-            "foreignerHoldRatio": "4.84%",
-            "organPureBuyQuant": "-364,481",
-            "individualPureBuyQuant": "+292,216",
-            "closePrice": "3,205",
-            "compareToPreviousClosePrice": "55",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            },
-            "accumulatedTradingVolume": "2,711,597"
           }
         ],
         "researches": [
@@ -1183,7 +1183,7 @@
             "nm": "한온시스템",
             "bnm": "한화투자증권",
             "tit": "ESS/데이터센터 사업 다변화 기대감 반영",
-            "rcnt": "11215",
+            "rcnt": "11274",
             "wdt": "20261203"
           },
           {
@@ -1192,7 +1192,7 @@
             "nm": "한온시스템",
             "bnm": "대신증권",
             "tit": "어제는 방어, 이제는 성장",
-            "rcnt": "5366",
+            "rcnt": "5381",
             "wdt": "20261109"
           },
           {
@@ -1201,7 +1201,7 @@
             "nm": "한온시스템",
             "bnm": "하나증권",
             "tit": "원가는 해냈고, 이제 수주의 차례",
-            "rcnt": "10163",
+            "rcnt": "10173",
             "wdt": "20261106"
           },
           {
@@ -1210,7 +1210,7 @@
             "nm": "한온시스템",
             "bnm": "미래에셋증권",
             "tit": "3Q26 리뷰: 비용절감 지속, 전기차 수혜주",
-            "rcnt": "8750",
+            "rcnt": "8757",
             "wdt": "20261106"
           },
           {
@@ -1219,7 +1219,7 @@
             "nm": "한온시스템",
             "bnm": "대신증권",
             "tit": "어제는 방어, 이제는 성장",
-            "rcnt": "3185",
+            "rcnt": "3188",
             "wdt": "20261106"
           }
         ],
@@ -1270,17 +1270,17 @@
             "reutersCode": "161390",
             "stockName": "한국타이어앤테크놀로지",
             "sosok": "0",
-            "closePrice": "58,200",
-            "compareToPreviousClosePrice": "2,300",
+            "closePrice": "57,900",
+            "compareToPreviousClosePrice": "2,000",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "4.11",
+            "fluctuationsRatio": "3.58",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "7,209,529",
+            "marketValue": "7,172,366",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1308,17 +1308,17 @@
             "reutersCode": "007340",
             "stockName": "DN오토모티브",
             "sosok": "0",
-            "closePrice": "43,850",
-            "compareToPreviousClosePrice": "3,400",
+            "closePrice": "43,650",
+            "compareToPreviousClosePrice": "3,200",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "8.41",
+            "fluctuationsRatio": "7.91",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "2,565,701",
+            "marketValue": "2,553,999",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1384,17 +1384,17 @@
             "reutersCode": "000240",
             "stockName": "한국앤컴퍼니",
             "sosok": "0",
-            "closePrice": "21,100",
-            "compareToPreviousClosePrice": "1,180",
+            "closePrice": "21,250",
+            "compareToPreviousClosePrice": "1,330",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "5.92",
+            "fluctuationsRatio": "6.68",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "2,003,133",
+            "marketValue": "2,017,373",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1422,17 +1422,17 @@
             "reutersCode": "437730",
             "stockName": "삼현",
             "sosok": "1",
-            "closePrice": "61,300",
-            "compareToPreviousClosePrice": "300",
+            "closePrice": "61,400",
+            "compareToPreviousClosePrice": "400",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "0.49",
+            "fluctuationsRatio": "0.66",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "1,981,754",
+            "marketValue": "1,984,987",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1464,6 +1464,22 @@
         "irScheduleInfo": null
       },
       "trend": [
+        {
+          "itemCode": "018880",
+          "bizdate": "20261207",
+          "foreignerPureBuyQuant": "+290,104",
+          "foreignerHoldRatio": "5.13%",
+          "organPureBuyQuant": "+11,902",
+          "individualPureBuyQuant": "-115,885",
+          "closePrice": "3,550",
+          "compareToPreviousClosePrice": "70",
+          "compareToPreviousPrice": {
+            "code": "2",
+            "text": "상승",
+            "name": "RISING"
+          },
+          "accumulatedTradingVolume": "3,384,660"
+        },
         {
           "itemCode": "018880",
           "bizdate": "20261204",
@@ -1607,22 +1623,6 @@
             "name": "RISING"
           },
           "accumulatedTradingVolume": "3,657,995"
-        },
-        {
-          "itemCode": "018880",
-          "bizdate": "20261123",
-          "foreignerPureBuyQuant": "-91,302",
-          "foreignerHoldRatio": "4.63%",
-          "organPureBuyQuant": "+205,273",
-          "individualPureBuyQuant": "-228,548",
-          "closePrice": "2,910",
-          "compareToPreviousClosePrice": "-20",
-          "compareToPreviousPrice": {
-            "code": "5",
-            "text": "하락",
-            "name": "FALLING"
-          },
-          "accumulatedTradingVolume": "3,007,056"
         }
       ],
       "annual": {
@@ -2155,6 +2155,22 @@
         "dealTrendInfos": [
           {
             "itemCode": "458250",
+            "bizdate": "20261207",
+            "foreignerPureBuyQuant": "+1,252",
+            "foreignerHoldRatio": "0.01%",
+            "organPureBuyQuant": "-3,286",
+            "individualPureBuyQuant": "+2,034",
+            "closePrice": "33,590",
+            "compareToPreviousClosePrice": "0",
+            "compareToPreviousPrice": {
+              "code": "3",
+              "text": "보합",
+              "name": "UNCHANGED"
+            },
+            "accumulatedTradingVolume": "92,670"
+          },
+          {
+            "itemCode": "458250",
             "bizdate": "20261204",
             "foreignerPureBuyQuant": "-2,816",
             "foreignerHoldRatio": "0.00%",
@@ -2216,22 +2232,6 @@
               "name": "FALLING"
             },
             "accumulatedTradingVolume": "47,127"
-          },
-          {
-            "itemCode": "458250",
-            "bizdate": "20261130",
-            "foreignerPureBuyQuant": "-10,762",
-            "foreignerHoldRatio": "0.00%",
-            "organPureBuyQuant": "+12,007",
-            "individualPureBuyQuant": "-421",
-            "closePrice": "34,045",
-            "compareToPreviousClosePrice": "-115",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            },
-            "accumulatedTradingVolume": "68,547"
           }
         ],
         "researches": [],
@@ -2473,6 +2473,22 @@
       "trend": [
         {
           "itemCode": "458250",
+          "bizdate": "20261207",
+          "foreignerPureBuyQuant": "+1,252",
+          "foreignerHoldRatio": "0.01%",
+          "organPureBuyQuant": "-3,286",
+          "individualPureBuyQuant": "+2,034",
+          "closePrice": "33,590",
+          "compareToPreviousClosePrice": "0",
+          "compareToPreviousPrice": {
+            "code": "3",
+            "text": "보합",
+            "name": "UNCHANGED"
+          },
+          "accumulatedTradingVolume": "92,670"
+        },
+        {
+          "itemCode": "458250",
           "bizdate": "20261204",
           "foreignerPureBuyQuant": "-2,816",
           "foreignerHoldRatio": "0.00%",
@@ -2614,22 +2630,6 @@
             "name": "RISING"
           },
           "accumulatedTradingVolume": "127,495"
-        },
-        {
-          "itemCode": "458250",
-          "bizdate": "20261123",
-          "foreignerPureBuyQuant": "+130",
-          "foreignerHoldRatio": "0.00%",
-          "organPureBuyQuant": "+7,631",
-          "individualPureBuyQuant": "-6,661",
-          "closePrice": "34,170",
-          "compareToPreviousClosePrice": "320",
-          "compareToPreviousPrice": {
-            "code": "2",
-            "text": "상승",
-            "name": "RISING"
-          },
-          "accumulatedTradingVolume": "82,941"
         }
       ],
       "annual": {
@@ -2790,6 +2790,22 @@
         "dealTrendInfos": [
           {
             "itemCode": "252670",
+            "bizdate": "20261207",
+            "foreignerPureBuyQuant": "-22,972,235",
+            "foreignerHoldRatio": "6.84%",
+            "organPureBuyQuant": "+337,170,277",
+            "individualPureBuyQuant": "-320,883,907",
+            "closePrice": "107",
+            "compareToPreviousClosePrice": "2",
+            "compareToPreviousPrice": {
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
+            },
+            "accumulatedTradingVolume": "9,111,920,984"
+          },
+          {
+            "itemCode": "252670",
             "bizdate": "20261204",
             "foreignerPureBuyQuant": "+116,035,808",
             "foreignerHoldRatio": "8.02%",
@@ -2851,22 +2867,6 @@
               "name": "FALLING"
             },
             "accumulatedTradingVolume": "9,042,106,799"
-          },
-          {
-            "itemCode": "252670",
-            "bizdate": "20261130",
-            "foreignerPureBuyQuant": "-75,109,127",
-            "foreignerHoldRatio": "3.33%",
-            "organPureBuyQuant": "-928,675,151",
-            "individualPureBuyQuant": "+958,776,158",
-            "closePrice": "110",
-            "compareToPreviousClosePrice": "-15",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            },
-            "accumulatedTradingVolume": "6,138,312,087"
           }
         ],
         "researches": [],
@@ -3108,6 +3108,22 @@
       "trend": [
         {
           "itemCode": "252670",
+          "bizdate": "20261207",
+          "foreignerPureBuyQuant": "-22,972,235",
+          "foreignerHoldRatio": "6.84%",
+          "organPureBuyQuant": "+337,170,277",
+          "individualPureBuyQuant": "-320,883,907",
+          "closePrice": "107",
+          "compareToPreviousClosePrice": "2",
+          "compareToPreviousPrice": {
+            "code": "2",
+            "text": "상승",
+            "name": "RISING"
+          },
+          "accumulatedTradingVolume": "9,111,920,984"
+        },
+        {
+          "itemCode": "252670",
           "bizdate": "20261204",
           "foreignerPureBuyQuant": "+116,035,808",
           "foreignerHoldRatio": "8.02%",
@@ -3249,22 +3265,6 @@
             "name": "FALLING"
           },
           "accumulatedTradingVolume": "10,291,538,740"
-        },
-        {
-          "itemCode": "252670",
-          "bizdate": "20261123",
-          "foreignerPureBuyQuant": "-28,936,046",
-          "foreignerHoldRatio": "6.40%",
-          "organPureBuyQuant": "+381,157,964",
-          "individualPureBuyQuant": "-337,113,793",
-          "closePrice": "140",
-          "compareToPreviousClosePrice": "8",
-          "compareToPreviousPrice": {
-            "code": "2",
-            "text": "상승",
-            "name": "RISING"
-          },
-          "accumulatedTradingVolume": "11,976,940,624"
         }
       ],
       "annual": {
@@ -3319,12 +3319,12 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "957,930"
+            "value": "968,126"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "738억"
+            "value": "746억"
           },
           {
             "code": "marketValue",
@@ -3399,6 +3399,22 @@
         "dealTrendInfos": [
           {
             "itemCode": "007660",
+            "bizdate": "20261207",
+            "foreignerPureBuyQuant": "-82,261",
+            "foreignerHoldRatio": "15.31%",
+            "organPureBuyQuant": "+48,362",
+            "individualPureBuyQuant": "+33,076",
+            "closePrice": "77,000",
+            "compareToPreviousClosePrice": "200",
+            "compareToPreviousPrice": {
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
+            },
+            "accumulatedTradingVolume": "549,125"
+          },
+          {
+            "itemCode": "007660",
             "bizdate": "20261204",
             "foreignerPureBuyQuant": "-49,519",
             "foreignerHoldRatio": "15.42%",
@@ -3460,22 +3476,6 @@
               "name": "RISING"
             },
             "accumulatedTradingVolume": "1,268,729"
-          },
-          {
-            "itemCode": "007660",
-            "bizdate": "20261130",
-            "foreignerPureBuyQuant": "+239,606",
-            "foreignerHoldRatio": "15.21%",
-            "organPureBuyQuant": "+111,146",
-            "individualPureBuyQuant": "-354,137",
-            "closePrice": "75,900",
-            "compareToPreviousClosePrice": "7,500",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            },
-            "accumulatedTradingVolume": "1,197,026"
           }
         ],
         "researches": [
@@ -3485,7 +3485,7 @@
             "nm": "이수페타시스",
             "bnm": "DS투자증권",
             "tit": "3Q26 Re: 놀라운 수익성의 연속",
-            "rcnt": "14374",
+            "rcnt": "14427",
             "wdt": "20261125"
           },
           {
@@ -3494,7 +3494,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "이익 레벨업, 탈중국 + 지정학적 요소에 주목",
-            "rcnt": "15520",
+            "rcnt": "15562",
             "wdt": "20261120"
           },
           {
@@ -3503,7 +3503,7 @@
             "nm": "이수페타시스",
             "bnm": "하나증권",
             "tit": "다시 좀 올라갈 때가 됐다",
-            "rcnt": "11184",
+            "rcnt": "11196",
             "wdt": "20261117"
           },
           {
@@ -3512,7 +3512,7 @@
             "nm": "이수페타시스",
             "bnm": "SK증권",
             "tit": "판가 인상 싸이클에 증설 경쟁 본격화",
-            "rcnt": "9205",
+            "rcnt": "9216",
             "wdt": "20261117"
           },
           {
@@ -3521,7 +3521,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "3Q는 무난, 4Q부터 폭발. 멀리보면 더 매력적인 기업",
-            "rcnt": "16100",
+            "rcnt": "16107",
             "wdt": "20261012"
           }
         ],
@@ -3572,17 +3572,17 @@
             "reutersCode": "000660",
             "stockName": "SK하이닉스",
             "sosok": "0",
-            "closePrice": "1,230,000",
-            "compareToPreviousClosePrice": "-23,000",
+            "closePrice": "1,227,000",
+            "compareToPreviousClosePrice": "-26,000",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-1.84",
+            "fluctuationsRatio": "-2.08",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "869,362,884",
+            "marketValue": "867,242,487",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3610,17 +3610,17 @@
             "reutersCode": "402340",
             "stockName": "SK스퀘어",
             "sosok": "0",
-            "closePrice": "768,000",
-            "compareToPreviousClosePrice": "-25,000",
+            "closePrice": "767,000",
+            "compareToPreviousClosePrice": "-26,000",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-3.15",
+            "fluctuationsRatio": "-3.28",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "101,317,630",
+            "marketValue": "101,185,706",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3648,17 +3648,17 @@
             "reutersCode": "042700",
             "stockName": "한미반도체",
             "sosok": "0",
-            "closePrice": "167,400",
-            "compareToPreviousClosePrice": "-1,700",
+            "closePrice": "167,500",
+            "compareToPreviousClosePrice": "-1,600",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-1.01",
+            "fluctuationsRatio": "-0.95",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "15,955,262",
+            "marketValue": "15,964,793",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3686,17 +3686,17 @@
             "reutersCode": "036930",
             "stockName": "주성엔지니어링",
             "sosok": "1",
-            "closePrice": "147,000",
-            "compareToPreviousClosePrice": "-7,600",
+            "closePrice": "146,800",
+            "compareToPreviousClosePrice": "-7,800",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-4.92",
+            "fluctuationsRatio": "-5.05",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "6,832,724",
+            "marketValue": "6,823,428",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3766,6 +3766,22 @@
         "irScheduleInfo": null
       },
       "trend": [
+        {
+          "itemCode": "007660",
+          "bizdate": "20261207",
+          "foreignerPureBuyQuant": "-82,261",
+          "foreignerHoldRatio": "15.31%",
+          "organPureBuyQuant": "+48,362",
+          "individualPureBuyQuant": "+33,076",
+          "closePrice": "77,000",
+          "compareToPreviousClosePrice": "200",
+          "compareToPreviousPrice": {
+            "code": "2",
+            "text": "상승",
+            "name": "RISING"
+          },
+          "accumulatedTradingVolume": "549,125"
+        },
         {
           "itemCode": "007660",
           "bizdate": "20261204",
@@ -3909,22 +3925,6 @@
             "name": "FALLING"
           },
           "accumulatedTradingVolume": "1,408,776"
-        },
-        {
-          "itemCode": "007660",
-          "bizdate": "20261123",
-          "foreignerPureBuyQuant": "+300,235",
-          "foreignerHoldRatio": "14.34%",
-          "organPureBuyQuant": "-149,431",
-          "individualPureBuyQuant": "-150,992",
-          "closePrice": "72,800",
-          "compareToPreviousClosePrice": "3,200",
-          "compareToPreviousPrice": {
-            "code": "2",
-            "text": "상승",
-            "name": "RISING"
-          },
-          "accumulatedTradingVolume": "1,396,044"
         }
       ],
       "annual": {
