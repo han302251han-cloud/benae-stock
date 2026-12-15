@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 05:56",
+  "updated": "2026-12-16 07:15",
   "stocks": {
     "005010": {
       "integ": {
@@ -11,47 +11,32 @@
           {
             "code": "lastClosePrice",
             "key": "전일",
-            "value": "2,915"
+            "value": "-"
           },
           {
             "code": "openPrice",
             "key": "시가",
-            "value": "2,935",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "highPrice",
             "key": "고가",
-            "value": "2,935",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "2,790",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            }
+            "value": "-"
           },
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "173,077"
+            "value": "-"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "4.91억"
+            "value": "-"
           },
           {
             "code": "marketValue",
@@ -984,47 +969,32 @@
           {
             "code": "lastClosePrice",
             "key": "전일",
-            "value": "3,545"
+            "value": "-"
           },
           {
             "code": "openPrice",
             "key": "시가",
-            "value": "3,550",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "highPrice",
             "key": "고가",
-            "value": "3,590",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "3,455",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            }
+            "value": "-"
           },
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "2,250,170"
+            "value": "-"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "79.1억"
+            "value": "-"
           },
           {
             "code": "marketValue",
@@ -1183,7 +1153,7 @@
             "nm": "한온시스템",
             "bnm": "한화투자증권",
             "tit": "ESS/데이터센터 사업 다변화 기대감 반영",
-            "rcnt": "14162",
+            "rcnt": "14167",
             "wdt": "20261203"
           },
           {
@@ -1192,7 +1162,7 @@
             "nm": "한온시스템",
             "bnm": "대신증권",
             "tit": "어제는 방어, 이제는 성장",
-            "rcnt": "6075",
+            "rcnt": "6077",
             "wdt": "20261109"
           },
           {
@@ -1201,7 +1171,7 @@
             "nm": "한온시스템",
             "bnm": "하나증권",
             "tit": "원가는 해냈고, 이제 수주의 차례",
-            "rcnt": "10775",
+            "rcnt": "10777",
             "wdt": "20261106"
           },
           {
@@ -1210,7 +1180,7 @@
             "nm": "한온시스템",
             "bnm": "미래에셋증권",
             "tit": "3Q26 리뷰: 비용절감 지속, 전기차 수혜주",
-            "rcnt": "9167",
+            "rcnt": "9168",
             "wdt": "20261106"
           },
           {
@@ -2008,47 +1978,32 @@
           {
             "code": "lastClosePrice",
             "key": "전일",
-            "value": "34,620"
+            "value": "-"
           },
           {
             "code": "openPrice",
             "key": "시가",
-            "value": "34,970",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "highPrice",
             "key": "고가",
-            "value": "35,050",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "34,780",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "95,433"
+            "value": "-"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "33.3억"
+            "value": "-"
           },
           {
             "code": "highPriceOf52WeeksAdjusted",
@@ -2267,10 +2222,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/360750",
             "newPcUrl": "https://stock.naver.com/domestic/stock/360750"
@@ -2305,10 +2260,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/069500",
             "newPcUrl": "https://stock.naver.com/domestic/stock/069500"
@@ -2343,10 +2298,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/488770",
             "newPcUrl": "https://stock.naver.com/domestic/stock/488770"
@@ -2381,10 +2336,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/133690",
             "newPcUrl": "https://stock.naver.com/domestic/stock/133690"
@@ -2419,10 +2374,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379800",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379800"
@@ -2457,10 +2412,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379810",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379810"
@@ -2649,47 +2604,32 @@
           {
             "code": "lastClosePrice",
             "key": "전일",
-            "value": "112"
+            "value": "-"
           },
           {
             "code": "openPrice",
             "key": "시가",
-            "value": "113",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "highPrice",
             "key": "고가",
-            "value": "123",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "112",
-            "compareToPreviousPrice": {
-              "code": "3",
-              "text": "보합",
-              "name": "UNCHANGED"
-            }
+            "value": "-"
           },
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "7,672,320,422"
+            "value": "-"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "9,103억"
+            "value": "-"
           },
           {
             "code": "highPriceOf52Weeks",
@@ -2901,10 +2841,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/360750",
             "newPcUrl": "https://stock.naver.com/domestic/stock/360750"
@@ -2939,10 +2879,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/069500",
             "newPcUrl": "https://stock.naver.com/domestic/stock/069500"
@@ -2977,10 +2917,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/488770",
             "newPcUrl": "https://stock.naver.com/domestic/stock/488770"
@@ -3015,10 +2955,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/133690",
             "newPcUrl": "https://stock.naver.com/domestic/stock/133690"
@@ -3053,10 +2993,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379800",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379800"
@@ -3091,10 +3031,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379810",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379810"
@@ -3283,47 +3223,32 @@
           {
             "code": "lastClosePrice",
             "key": "전일",
-            "value": "75,000"
+            "value": "76,100"
           },
           {
             "code": "openPrice",
             "key": "시가",
-            "value": "74,500",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            }
+            "value": "-"
           },
           {
             "code": "highPrice",
             "key": "고가",
-            "value": "76,500",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            }
+            "value": "-"
           },
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "72,600",
-            "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
-            }
+            "value": "-"
           },
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "635,177"
+            "value": "-"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "475억"
+            "value": "-"
           },
           {
             "code": "marketValue",
@@ -3484,7 +3409,7 @@
             "nm": "이수페타시스",
             "bnm": "DS투자증권",
             "tit": "3Q26 Re: 놀라운 수익성의 연속",
-            "rcnt": "17017",
+            "rcnt": "17025",
             "wdt": "20261125"
           },
           {
@@ -3493,7 +3418,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "이익 레벨업, 탈중국 + 지정학적 요소에 주목",
-            "rcnt": "17538",
+            "rcnt": "17545",
             "wdt": "20261120"
           },
           {
@@ -3502,7 +3427,7 @@
             "nm": "이수페타시스",
             "bnm": "하나증권",
             "tit": "다시 좀 올라갈 때가 됐다",
-            "rcnt": "12145",
+            "rcnt": "12151",
             "wdt": "20261117"
           },
           {
@@ -3511,7 +3436,7 @@
             "nm": "이수페타시스",
             "bnm": "SK증권",
             "tit": "판가 인상 싸이클에 증설 경쟁 본격화",
-            "rcnt": "9829",
+            "rcnt": "9834",
             "wdt": "20261117"
           },
           {
@@ -3520,7 +3445,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "3Q는 무난, 4Q부터 폭발. 멀리보면 더 매력적인 기업",
-            "rcnt": "16583",
+            "rcnt": "16584",
             "wdt": "20261012"
           }
         ],
