@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 17:07",
+  "updated": "2026-12-22 18:37",
   "stocks": {
     "005010": {
       "integ": {
@@ -46,7 +46,7 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "184,992"
+            "value": "185,234"
           },
           {
             "code": "accumulatedTradingValue",
@@ -56,7 +56,7 @@
           {
             "code": "marketValue",
             "key": "시총",
-            "value": "1,646억"
+            "value": "1,638억"
           },
           {
             "code": "foreignRate",
@@ -236,10 +236,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/005490",
             "newPcUrl": "https://stock.naver.com/domestic/stock/005490"
@@ -251,17 +251,17 @@
             "reutersCode": "004020",
             "stockName": "현대제철",
             "sosok": "0",
-            "closePrice": "30,950",
-            "compareToPreviousClosePrice": "850",
+            "closePrice": "31,000",
+            "compareToPreviousClosePrice": "900",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "2.82",
+            "fluctuationsRatio": "2.99",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "4,130,147",
+            "marketValue": "4,136,819",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -274,10 +274,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/004020",
             "newPcUrl": "https://stock.naver.com/domestic/stock/004020"
@@ -289,17 +289,17 @@
             "reutersCode": "001430",
             "stockName": "세아베스틸지주",
             "sosok": "0",
-            "closePrice": "38,650",
-            "compareToPreviousClosePrice": "1,400",
+            "closePrice": "38,950",
+            "compareToPreviousClosePrice": "1,700",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "3.76",
+            "fluctuationsRatio": "4.56",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "1,386,070",
+            "marketValue": "1,396,829",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -312,51 +312,13 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/001430",
             "newPcUrl": "https://stock.naver.com/domestic/stock/001430"
-          },
-          {
-            "stockType": "domestic",
-            "stockEndType": "stock",
-            "itemCode": "003030",
-            "reutersCode": "003030",
-            "stockName": "세아제강지주",
-            "sosok": "0",
-            "closePrice": "124,100",
-            "compareToPreviousClosePrice": "9,600",
-            "compareToPreviousPrice": {
-              "code": "2",
-              "text": "상승",
-              "name": "RISING"
-            },
-            "fluctuationsRatio": "8.38",
-            "accumulatedTradingVolume": "-",
-            "accumulatedTradingValue": "-",
-            "marketValue": "513,979",
-            "nav": "N/A",
-            "threeMonthEarningRate": "N/A",
-            "stockExchangeType": {
-              "code": "KS",
-              "zoneId": "Asia/Seoul",
-              "nationType": "KOR",
-              "delayTime": 0,
-              "startTime": "0900",
-              "endTime": "1530",
-              "closePriceSendTime": "1630",
-              "nameKor": "코스피",
-              "nameEng": "KOSPI",
-              "stockType": "domestic",
-              "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
-            },
-            "endUrl": "https://m.stock.naver.com/domestic/stock/003030",
-            "newPcUrl": "https://stock.naver.com/domestic/stock/003030"
           },
           {
             "stockType": "domestic",
@@ -365,17 +327,17 @@
             "reutersCode": "058650",
             "stockName": "세아홀딩스",
             "sosok": "0",
-            "closePrice": "126,500",
-            "compareToPreviousClosePrice": "-2,500",
+            "closePrice": "129,100",
+            "compareToPreviousClosePrice": "100",
             "compareToPreviousPrice": {
-              "code": "5",
-              "text": "하락",
-              "name": "FALLING"
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
             },
-            "fluctuationsRatio": "-1.94",
+            "fluctuationsRatio": "0.08",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "512,987",
+            "marketValue": "523,530",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -388,13 +350,51 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
+              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSPI"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/058650",
             "newPcUrl": "https://stock.naver.com/domestic/stock/058650"
+          },
+          {
+            "stockType": "domestic",
+            "stockEndType": "stock",
+            "itemCode": "003030",
+            "reutersCode": "003030",
+            "stockName": "세아제강지주",
+            "sosok": "0",
+            "closePrice": "124,800",
+            "compareToPreviousClosePrice": "10,300",
+            "compareToPreviousPrice": {
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
+            },
+            "fluctuationsRatio": "9.00",
+            "accumulatedTradingVolume": "-",
+            "accumulatedTradingValue": "-",
+            "marketValue": "516,878",
+            "nav": "N/A",
+            "threeMonthEarningRate": "N/A",
+            "stockExchangeType": {
+              "code": "KS",
+              "zoneId": "Asia/Seoul",
+              "nationType": "KOR",
+              "delayTime": 0,
+              "startTime": "0900",
+              "endTime": "1530",
+              "closePriceSendTime": "1630",
+              "nameKor": "코스피",
+              "nameEng": "KOSPI",
+              "name": "KOSPI",
+              "stockType": "domestic",
+              "nationCode": "KOR",
+              "nationName": "대한민국"
+            },
+            "endUrl": "https://m.stock.naver.com/domestic/stock/003030",
+            "newPcUrl": "https://stock.naver.com/domestic/stock/003030"
           },
           {
             "stockType": "domestic",
@@ -426,10 +426,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스닥",
               "nameEng": "KOSDAQ",
+              "name": "KOSDAQ",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국",
-              "name": "KOSDAQ"
+              "nationName": "대한민국"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/009520",
             "newPcUrl": "https://stock.naver.com/domestic/stock/009520"
@@ -1019,17 +1019,17 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "2,554,724"
+            "value": "2,614,783"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "94.3억"
+            "value": "96.6억"
           },
           {
             "code": "marketValue",
             "key": "시총",
-            "value": "3조 7,817억"
+            "value": "3조 7,869억"
           },
           {
             "code": "foreignRate",
@@ -1061,7 +1061,7 @@
           {
             "code": "cnsPer",
             "key": "추정PER",
-            "value": "27.71배"
+            "value": "27.74배"
           },
           {
             "code": "cnsEps",
@@ -1071,7 +1071,7 @@
           {
             "code": "pbr",
             "key": "PBR",
-            "value": "1.06배",
+            "value": "1.07배",
             "valueDesc": "2026.09."
           },
           {
@@ -1183,7 +1183,7 @@
             "nm": "한온시스템",
             "bnm": "한화투자증권",
             "tit": "ESS/데이터센터 사업 다변화 기대감 반영",
-            "rcnt": "15086",
+            "rcnt": "15102",
             "wdt": "20261203"
           },
           {
@@ -1192,7 +1192,7 @@
             "nm": "한온시스템",
             "bnm": "대신증권",
             "tit": "어제는 방어, 이제는 성장",
-            "rcnt": "6499",
+            "rcnt": "6506",
             "wdt": "20261109"
           },
           {
@@ -1201,7 +1201,7 @@
             "nm": "한온시스템",
             "bnm": "하나증권",
             "tit": "원가는 해냈고, 이제 수주의 차례",
-            "rcnt": "11154",
+            "rcnt": "11160",
             "wdt": "20261106"
           },
           {
@@ -1210,7 +1210,7 @@
             "nm": "한온시스템",
             "bnm": "미래에셋증권",
             "tit": "3Q26 리뷰: 비용절감 지속, 전기차 수혜주",
-            "rcnt": "9410",
+            "rcnt": "9413",
             "wdt": "20261106"
           },
           {
@@ -1219,7 +1219,7 @@
             "nm": "한온시스템",
             "bnm": "대신증권",
             "tit": "어제는 방어, 이제는 성장",
-            "rcnt": "3570",
+            "rcnt": "3571",
             "wdt": "20261106"
           }
         ],
@@ -1232,17 +1232,17 @@
             "reutersCode": "012330",
             "stockName": "현대모비스",
             "sosok": "0",
-            "closePrice": "447,000",
-            "compareToPreviousClosePrice": "0",
+            "closePrice": "447,500",
+            "compareToPreviousClosePrice": "500",
             "compareToPreviousPrice": {
-              "code": "3",
-              "text": "보합",
-              "name": "UNCHANGED"
+              "code": "2",
+              "text": "상승",
+              "name": "RISING"
             },
-            "fluctuationsRatio": "0.00",
+            "fluctuationsRatio": "0.11",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "40,149,801",
+            "marketValue": "40,194,711",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1270,17 +1270,17 @@
             "reutersCode": "161390",
             "stockName": "한국타이어앤테크놀로지",
             "sosok": "0",
-            "closePrice": "64,400",
-            "compareToPreviousClosePrice": "300",
+            "closePrice": "64,300",
+            "compareToPreviousClosePrice": "200",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "0.47",
+            "fluctuationsRatio": "0.31",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "7,977,554",
+            "marketValue": "7,965,166",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1308,17 +1308,17 @@
             "reutersCode": "007340",
             "stockName": "DN오토모티브",
             "sosok": "0",
-            "closePrice": "48,750",
-            "compareToPreviousClosePrice": "500",
+            "closePrice": "48,950",
+            "compareToPreviousClosePrice": "700",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "1.04",
+            "fluctuationsRatio": "1.45",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "2,852,404",
+            "marketValue": "2,864,106",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1346,17 +1346,17 @@
             "reutersCode": "437730",
             "stockName": "삼현",
             "sosok": "1",
-            "closePrice": "77,800",
-            "compareToPreviousClosePrice": "-2,000",
+            "closePrice": "77,700",
+            "compareToPreviousClosePrice": "-2,100",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-2.51",
+            "fluctuationsRatio": "-2.63",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "2,530,946",
+            "marketValue": "2,527,693",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -1422,17 +1422,17 @@
             "reutersCode": "000240",
             "stockName": "한국앤컴퍼니",
             "sosok": "0",
-            "closePrice": "22,850",
-            "compareToPreviousClosePrice": "200",
+            "closePrice": "23,050",
+            "compareToPreviousClosePrice": "400",
             "compareToPreviousPrice": {
               "code": "2",
               "text": "상승",
               "name": "RISING"
             },
-            "fluctuationsRatio": "0.88",
+            "fluctuationsRatio": "1.77",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "2,169,270",
+            "marketValue": "2,188,257",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -2267,10 +2267,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/360750",
             "newPcUrl": "https://stock.naver.com/domestic/stock/360750"
@@ -2305,10 +2305,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/069500",
             "newPcUrl": "https://stock.naver.com/domestic/stock/069500"
@@ -2343,10 +2343,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/488770",
             "newPcUrl": "https://stock.naver.com/domestic/stock/488770"
@@ -2381,10 +2381,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/133690",
             "newPcUrl": "https://stock.naver.com/domestic/stock/133690"
@@ -2419,10 +2419,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379800",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379800"
@@ -2457,10 +2457,10 @@
               "closePriceSendTime": "1630",
               "nameKor": "코스피",
               "nameEng": "KOSPI",
-              "name": "KOSPI",
               "stockType": "domestic",
               "nationCode": "KOR",
-              "nationName": "대한민국"
+              "nationName": "대한민국",
+              "name": "KOSPI"
             },
             "endUrl": "https://m.stock.naver.com/domestic/stock/379810",
             "newPcUrl": "https://stock.naver.com/domestic/stock/379810"
@@ -2784,7 +2784,8 @@
           "totalFee": 0.64,
           "returnRate1m": -21.97,
           "returnRate3m": 49.28,
-          "returnRate1y": -85.33
+          "returnRate1y": -85.33,
+          "marketValueRaw": "900612000000"
         },
         "dealTrendInfos": [
           {
@@ -3308,7 +3309,7 @@
           {
             "code": "lowPrice",
             "key": "저가",
-            "value": "74,200",
+            "value": "74,100",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
@@ -3318,12 +3319,12 @@
           {
             "code": "accumulatedTradingVolume",
             "key": "거래량",
-            "value": "811,832"
+            "value": "831,417"
           },
           {
             "code": "accumulatedTradingValue",
             "key": "대금",
-            "value": "615억"
+            "value": "629억"
           },
           {
             "code": "marketValue",
@@ -3484,7 +3485,7 @@
             "nm": "이수페타시스",
             "bnm": "DS투자증권",
             "tit": "3Q26 Re: 놀라운 수익성의 연속",
-            "rcnt": "18418",
+            "rcnt": "18434",
             "wdt": "20261125"
           },
           {
@@ -3493,7 +3494,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "이익 레벨업, 탈중국 + 지정학적 요소에 주목",
-            "rcnt": "18480",
+            "rcnt": "18493",
             "wdt": "20261120"
           },
           {
@@ -3502,7 +3503,7 @@
             "nm": "이수페타시스",
             "bnm": "하나증권",
             "tit": "다시 좀 올라갈 때가 됐다",
-            "rcnt": "12953",
+            "rcnt": "12965",
             "wdt": "20261117"
           },
           {
@@ -3511,7 +3512,7 @@
             "nm": "이수페타시스",
             "bnm": "SK증권",
             "tit": "판가 인상 싸이클에 증설 경쟁 본격화",
-            "rcnt": "10240",
+            "rcnt": "10246",
             "wdt": "20261117"
           },
           {
@@ -3520,7 +3521,7 @@
             "nm": "이수페타시스",
             "bnm": "키움증권",
             "tit": "3Q는 무난, 4Q부터 폭발. 멀리보면 더 매력적인 기업",
-            "rcnt": "16908",
+            "rcnt": "16916",
             "wdt": "20261012"
           }
         ],
@@ -3533,17 +3534,17 @@
             "reutersCode": "005930",
             "stockName": "삼성전자",
             "sosok": "0",
-            "closePrice": "178,200",
-            "compareToPreviousClosePrice": "-7,400",
+            "closePrice": "178,400",
+            "compareToPreviousClosePrice": "-7,200",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-3.99",
+            "fluctuationsRatio": "-3.88",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "1,041,806,847",
+            "marketValue": "1,042,976,103",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3571,17 +3572,17 @@
             "reutersCode": "000660",
             "stockName": "SK하이닉스",
             "sosok": "0",
-            "closePrice": "1,178,000",
-            "compareToPreviousClosePrice": "-69,000",
+            "closePrice": "1,176,000",
+            "compareToPreviousClosePrice": "-71,000",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-5.53",
+            "fluctuationsRatio": "-5.69",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "832,609,331",
+            "marketValue": "831,195,733",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3647,17 +3648,17 @@
             "reutersCode": "042700",
             "stockName": "한미반도체",
             "sosok": "0",
-            "closePrice": "168,000",
-            "compareToPreviousClosePrice": "-11,800",
+            "closePrice": "167,900",
+            "compareToPreviousClosePrice": "-11,900",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-6.56",
+            "fluctuationsRatio": "-6.62",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "16,012,449",
+            "marketValue": "16,002,918",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3685,17 +3686,17 @@
             "reutersCode": "036930",
             "stockName": "주성엔지니어링",
             "sosok": "1",
-            "closePrice": "143,700",
-            "compareToPreviousClosePrice": "-13,100",
+            "closePrice": "143,800",
+            "compareToPreviousClosePrice": "-13,000",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-8.35",
+            "fluctuationsRatio": "-8.29",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "6,679,337",
+            "marketValue": "6,683,985",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
@@ -3723,17 +3724,17 @@
             "reutersCode": "222800",
             "stockName": "심텍",
             "sosok": "1",
-            "closePrice": "104,600",
-            "compareToPreviousClosePrice": "-6,800",
+            "closePrice": "104,000",
+            "compareToPreviousClosePrice": "-7,400",
             "compareToPreviousPrice": {
               "code": "5",
               "text": "하락",
               "name": "FALLING"
             },
-            "fluctuationsRatio": "-6.10",
+            "fluctuationsRatio": "-6.64",
             "accumulatedTradingVolume": "-",
             "accumulatedTradingValue": "-",
-            "marketValue": "4,161,350",
+            "marketValue": "4,137,480",
             "nav": "N/A",
             "threeMonthEarningRate": "N/A",
             "stockExchangeType": {
